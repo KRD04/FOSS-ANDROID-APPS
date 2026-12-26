@@ -283,6 +283,8 @@ To help out with this project:
     - ##### [RHvoice](https://f-droid.org/packages/com.github.olga_yakovleva.rhvoice.android/)
 
 ## Lifestyle
+- ### Recipe Manager & Cookbook
+    - ##### [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
 - ### Finance Tracker
     - ##### [Green Stash](https://f-droid.org/packages/com.starry.greenstash/)
     - ##### [Monekin](https://github.com/enrique-lozano/Monekin/)
